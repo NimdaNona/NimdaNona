@@ -4,7 +4,7 @@
 
 I build AI agents for incident response and threat hunting. At a U.S. bank, I built our incident response team's GitHub Copilot workspace and rolled it out to the SOC. Its triage agent reads the Splunk detection that fired, gathers evidence, and writes an investigation workbook. An analyst reviews the evidence and decides what happens next.
 
-In operational use, the agent takes about 10–15 minutes to triage an alert. The manual average was a little over an hour. The triage and threat-hunting demos below use synthetic data. [How I tested and rolled out the workspace](https://sterlingclifton.com/#case-study)
+In operational use, the agent triages an alert in 13 minutes on average. The analyst average was 70 minutes. The triage and threat-hunting demos below use synthetic data. [How I tested and rolled out the workspace](https://sterlingclifton.com/#case)
 
 ## Selected work
 
